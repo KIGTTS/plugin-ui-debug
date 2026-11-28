@@ -12,7 +12,7 @@ class UiDebugPlugin(
     initialStyles: Map<UiSlot, UiButtonStyle> = emptyMap(),
     private val saveStyles: (Map<UiSlot, UiButtonStyle>) -> Unit = {},
 ) : KigPlugin {
-    override val descriptor = PluginDescriptor("debug.ui", "界面调试插件", "在指定扩展区域插入指定数量的按钮或菜单项", version = "0.1.1")
+    override val descriptor = PluginDescriptor("debug.ui", "界面调试插件", "在指定扩展区域插入指定数量的按钮或菜单项", version = "1.0.0")
     override val localization = PluginLocalization("zh-CN", listOf("zh-CN", "zh-CN-x-casual", "en", "ko", "ja"))
     private var strings = PluginStrings(emptyMap())
     private var environment: PluginEnvironment? = null
